@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\data\\collegedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\data\\collegedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\collegewebapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\collegewebapplication1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|d:\\dotnet\\newgenfullstackproject\\collegemanegmentsystem\\collegewebapplication1\\models\\studentinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5059AA2C-D94F-4EDE-AA6A-8B9A770BB581}|CollegeWebApplication1\\CollegeWebApplication1.csproj|solutionrelative:collegewebapplication1\\models\\studentinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CollegeWebApplication1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABMAAAAAAAAAAABAPQoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T09:29:14.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "CollegeWebApplication1\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:23:04.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260207091428_CreateDBAndTable.cs",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs",
+              "RelativeToolTip": "CollegeWebApplication1\\Migrations\\20260207091428_CreateDBAndTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:14:29.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Program.cs",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Program.cs",
+              "RelativeToolTip": "CollegeWebApplication1\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBUAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T08:27:49.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\appsettings.json",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\appsettings.json",
+              "RelativeToolTip": "CollegeWebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAMBAvQoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T08:11:21.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CollegeWebApplication1",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\CollegeWebApplication1.csproj",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\CollegeWebApplication1.csproj",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\CollegeWebApplication1.csproj",
+              "RelativeToolTip": "CollegeWebApplication1\\CollegeWebApplication1.csproj",
+              "ViewState": "AgIAAAQAAABQMzMzMzMrwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-07T08:22:04.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CollegeDBContext.cs",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Data\\CollegeDBContext.cs",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Data\\CollegeDBContext.cs",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Data\\CollegeDBContext.cs",
+              "RelativeToolTip": "CollegeWebApplication1\\Data\\CollegeDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T08:20:46.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentInfo.cs",
+              "DocumentMoniker": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Models\\StudentInfo.cs",
+              "RelativeDocumentMoniker": "CollegeWebApplication1\\Models\\StudentInfo.cs",
+              "ToolTip": "D:\\Dotnet\\NewgenFullStackProject\\CollegeManegmentSystem\\CollegeWebApplication1\\Models\\StudentInfo.cs",
+              "RelativeToolTip": "CollegeWebApplication1\\Models\\StudentInfo.cs",
+              "ViewState": "AgIAAB8AAACAzMzMzMwYwCMAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:48:24.859Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
